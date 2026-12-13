@@ -1,1 +1,20 @@
-node_modules
+# Local state and histories must never enter the image via COPY . .
+.git
+**/.git
+**/node_modules
+**/dist
+**/.turbo
+**/coverage
+**/*.log
+**/*.bak
+**/*.pem
+**/*.key
+**/.npmrc
+**/.env
+**/.env.*
+!**/.env.example
+**/*.local.json
+**/*.tsbuildinfo
+
+# This build still uses the tracked src/env.json and src/configs/storage.json.
+# Keep those files as blank templates. Never build from personal runtime data.

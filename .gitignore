@@ -36,3 +36,12 @@ yarn-error.log*
 
 # vscode
 /*.http
+
+# Local-only secrets and backup copies (keep documentation examples)
+.env
+.env.*
+!.env.example
+*.local.json
+*.bak
+*.key
+*.log
